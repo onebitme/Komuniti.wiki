@@ -6,6 +6,6 @@ Here you may find:
 1. Project Requirements
 1. Design Phase
 1. Project Management
-1. Deployment
+1. Deployment Guide
 1. User Testing
 1. Helpful Links
