@@ -8,4 +8,5 @@ Here you may find:
 1. Project Management
 1. Deployment Guide
 1. User Testing
+1. User Guide
 1. Helpful Links
